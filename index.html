@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beanova Coffee Atelier</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <button class="order-btn">
+                    <i class="fas fa-bolt"></i> Order Now
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <div class="hero-badge">
+                    <i class="fas fa-mug-hot"></i>
+                    <span>Premium Coffee Experience</span>
+                </div>
+                <h1>
+                    <span class="gradient-text">BEANOVA</span>
+                    <span class="outline-text">COFFEE</span>
+                    <span class="gradient-text">ATELIER</span>
+                </h1>
+                <p>Immerse yourself in a world of vibrant flavors and artisanal craftsmanship. Every cup is a masterpiece, every sip an adventure into coffee perfection.</p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">
+                        <i class="fas fa-compass"></i> Explore Menu
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        <i class="fas fa-book-open"></i> Our Story
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-link instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link youtube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <div class="coffee-circle">
+                    <div class="circle-ring"></div>
+                    <img src="assests/cold coffee.png" alt="Coffee" class="coffee-img" id="heroImg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-content">
+            <div class="marquee-item">
+                <i class="fas fa-mug-hot"></i>
+                <span>ESPRESSO</span>
+                <i class="fas fa-star"></i>
+                <span>CAPPUCCINO</span>
+                <i class="fas fa-mug-hot"></i>
+                <span>LATTE</span>
+                <i class="fas fa-star"></i>
+                <span>MOCHA</span>
+                <i class="fas fa-mug-hot"></i>
+                <span>COLD BREW</span>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="marquee-item">
+                <i class="fas fa-mug-hot"></i>
+                <span>ESPRESSO</span>
+                <i class="fas fa-star"></i>
+                <span>CAPPUCCINO</span>
+                <i class="fas fa-mug-hot"></i>
+                <span>LATTE</span>
+                <i class="fas fa-star"></i>
+                <span>MOCHA</span>
+                <i class="fas fa-mug-hot"></i>
+                <span>COLD BREW</span>
+                <i class="fas fa-star"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="section-header fade-in">
+            <h2 class="section-title">EXPLORE OUR MENU</h2>
+            <p class="section-subtitle">Discover handcrafted beverages and delicious treats</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-coffee"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Hot Coffee</h3>
+                    <p>Rich and aromatic espresso-based drinks, expertly crafted to warm your soul</p>
+                    <a href="hot-coffee.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-snowflake"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Cold Coffee</h3>
+                    <p>Refreshing iced coffees perfect for any time of day</p>
+                    <a href="cold-coffee.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-glass-whiskey"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Cold Drinks</h3>
+                    <p>Fresh juices, smoothies, and specialty beverages</p>
+                    <a href="cold-drinks.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-mug-saucer"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Tea & Beverages</h3>
+                    <p>Premium teas and specialty hot beverages</p>
+                    <a href="tea-beverages.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-bread-slice"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Bakery</h3>
+                    <p>Freshly baked pastries, croissants, and breads</p>
+                    <a href="bakery.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-cake-candles"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Desserts</h3>
+                    <p>Decadent cakes, cookies, and sweet treats</p>
+                    <a href="desserts.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-cookie-bite"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Snacks</h3>
+                    <p>Savory bites and light snacks</p>
+                    <a href="snacks.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-pizza-slice"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Pizza</h3>
+                    <p>Wood-fired pizzas with premium toppings</p>
+                    <a href="pizza.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="menu-card fade-in">
+                <div class="menu-card-icon">
+                    <i class="fas fa-burger"></i>
+                </div>
+                <div class="menu-card-content">
+                    <h3>Burgers</h3>
+                    <p>Gourmet burgers made with quality ingredients</p>
+                    <a href="burgers.html" class="view-menu">
+                        Explore <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-header fade-in">
+            <h2 class="section-title">ABOUT BEANOVA</h2>
+            <p class="section-subtitle">Where passion meets perfection in every cup</p>
+        </div>
+        
+        <div class="about-content fade-in">
+            <div class="about-text">
+                <h3>Our Story</h3>
+                <p>Founded in 2015, Beanova Coffee Atelier began with a simple vision: to create a sanctuary where coffee lovers could experience the finest artisanal brews in an atmosphere of warmth and creativity. Our name, Beanova, represents renewal and freshness – values we bring to every cup we serve.</p>
+                
+                <p>We source our beans directly from sustainable farms across Ethiopia, Colombia, and Brazil, ensuring that every sip you take supports both exceptional quality and ethical practices. Our master baristas undergo rigorous training to perfect their craft, treating each drink as a unique work of art.</p>
+                
+                <p>Beyond coffee, Beanova has become a community hub where friends gather, ideas flourish, and memories are made. From our cozy interiors featuring local artwork to our curated menu of handcrafted treats, every detail is designed to elevate your experience.</p>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Menu Items</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">8+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="about-images">
+                <div class="about-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=500" alt="Coffee Shop Interior">
+                    <div class="about-img-overlay">
+                        <i class="fas fa-store"></i>
+                    </div>
+                </div>
+                <div class="about-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500" alt="Coffee Cup">
+                    <div class="about-img-overlay">
+                        <i class="fas fa-mug-hot"></i>
+                    </div>
+                </div>
+                <div class="about-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=500" alt="Barista Making Coffee">
+                    <div class="about-img-overlay">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section">
+        <div class="reviews-container">
+            <div class="section-header fade-in">
+                <h2 class="section-title">CUSTOMER REVIEWS</h2>
+                <p class="section-subtitle">What our coffee lovers say about us</p>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <div class="review-header">
+                        <div class="reviewer-img">S</div>
+                        <div class="reviewer-info">
+                            <h4>Sarah Johnson</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">The best coffee experience in town! The ambiance is cozy and welcoming, and their cappuccino is absolutely divine. The baristas are true artists who take pride in every cup they make.</p>
+                </div>
+
+                <div class="review-card fade-in">
+                    <div class="review-header">
+                        <div class="reviewer-img">M</div>
+                        <div class="reviewer-info">
+                            <h4>Michael Chen</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">Beanova has become my daily ritual! Their cold brew is perfection, and the pastries are always fresh. The staff remembers my order, which makes me feel like family. Highly recommend!</p>
+                </div>
+
+                <div class="review-card fade-in">
+                    <div class="review-header">
+                        <div class="reviewer-img">E</div>
+                        <div class="reviewer-info">
+                            <h4>Emily Rodriguez</h4>
+                            <div class="review-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-text">A hidden gem! The atmosphere is perfect for working or catching up with friends. Their signature lattes are incredible, and the dessert menu is to die for. Will definitely be coming back!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="section-header fade-in">
+            <h2 class="section-title">WHY CHOOSE US</h2>
+            <p class="section-subtitle">Excellence in every cup, passion in every creation</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>100% Arabica</h3>
+                <p>Premium hand-picked beans from high-altitude farms</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-fire"></i>
+                </div>
+                <h3>Fresh Roasted</h3>
+                <p>Small-batch roasting for optimal flavor</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>Expert Baristas</h3>
+                <p>Trained professionals crafting perfection</p>
+            </div>
+            <div class="feature-card fade-in">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Made with Love</h3>
+                <p>Every drink crafted with care and passion</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="section-header fade-in">
+            <h2 class="section-title">CRAFTED WITH PASSION</h2>
+            <p class="section-subtitle">Watch our artisans create coffee magic</p>
+        </div>
+        <div class="video-container fade-in">
+            <div class="video-overlay">
+                <button class="play-btn">
+                    <i class="fas fa-play"></i>
+                </button>
+            </div>
+            <video autoplay muted loop playsinline>
+                <source src="assests/coffee making.mp4" type="video/mp4">
+            </video>
+        </div>
+    </section>  
+
+    
+
+    <!-- Footer -->
+    <footer class="premium-footer" id="contact">
+    <div class="footer-wrapper">
+
+        <!-- BRAND -->
+        <div class="footer-card brand-card">
+            <h3>Beanova</h3>
+            <p class="tagline">Coffee Atelier</p>
+            <p class="desc">
+                Where passion meets perfection in every cup.  
+                Crafted with love, brewed with excellence.
+            </p>
+
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-card">
+            <h4>Contact</h4>
+            <ul class="footer-list">
+                <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+            </ul>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-card">
+            <h4>Quick Links</h4>
+            <ul class="footer-list links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-card">
+            <h4>Stay Updated</h4>
+            <p class="small">New brews, offers & events</p>
+            <div class="newsletter-box">
+                <input type="email" placeholder="Email address">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Fronted Design By - Yash Kakadiya
+    </div>
+</footer>
+
+
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

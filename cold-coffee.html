@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cold Coffee Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Header -->
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">COLD COFFEE</h1>
+            <p class="section-subtitle">Refreshing iced coffees perfect for any time of day</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <!-- Filters -->
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect cold coffee...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="iced">
+                <i class="fas fa-snowflake"></i> Iced
+            </button>
+            <button class="filter-btn" data-filter="frappe">
+                <i class="fas fa-blender"></i> Frappe
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Item 1 -->
+            <div class="menu-item" data-category="iced" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/Iced Latte.avif" alt="Iced Latte" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Iced Latte</h3>
+                    <p>Smooth espresso poured over ice with cold milk. A refreshing classic that's perfectly balanced and wonderfully cool on a warm day.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-snowflake"></i> Refreshing</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-item" data-category="iced" data-price="200">
+                <div class="item-image-wrapper">
+                    <img src="assests/Iced Americano.jpg" alt="Iced Americano" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Iced Americano</h3>
+                    <p>Bold espresso shots over ice with cold water. Perfect for those who love strong, pure coffee flavor without the sweetness.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bolt"></i> Strong</span>
+                        <span class="tag"><i class="fas fa-ban"></i> No Milk</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹200</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-item" data-category="iced" data-price="220">
+                <div class="item-image-wrapper">
+                    <img src="assests/Iced Mocha.jpg" alt="Iced Mocha" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-candy-cane"></i> Sweet
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Iced Mocha</h3>
+                    <p>Rich espresso with chocolate sauce, cold milk, and ice. Topped with whipped cream for a decadent chocolate coffee treat.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Creamy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹220</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="menu-item" data-category="iced" data-price="230">
+                <div class="item-image-wrapper">
+                    <img src="assests/Iced Caramel Macchiato.avif" alt="Iced Caramel Macchiato" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Iced Caramel Macchiato</h3>
+                    <p>Vanilla-flavored milk over ice with espresso and caramel drizzle. A sweet and refreshing favorite with beautiful layers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-honey-pot"></i> Caramel</span>
+                        <span class="tag"><i class="fas fa-award"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹230</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="menu-item" data-category="frappe" data-price="240">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Coffee Frappe.jpg" alt="Classic Frappe" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-star"></i> Signature
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Coffee Frappe</h3>
+                    <p>Blended iced coffee with milk and ice, topped with whipped cream. A smooth and frosty treat that's perfect for hot days.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-blender"></i> Blended</span>
+                        <span class="tag"><i class="fas fa-snowflake"></i> Frosty</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹240</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="menu-item" data-category="frappe" data-price="260">
+                <div class="item-image-wrapper">
+                    <img src="assests/Mocha Frappe.jpg" alt="Mocha Frappe" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Mocha Frappe</h3>
+                    <p>Rich chocolate and coffee blended with ice and milk. Topped with whipped cream and chocolate drizzle for extra indulgence.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Favorite</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹260</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="menu-item" data-category="frappe" data-price="270">
+                <div class="item-image-wrapper">
+                    <img src="assests/Caramel Frappe.webp" alt="Caramel Frappe" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-sparkles"></i> New
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Caramel Frappe</h3>
+                    <p>Buttery caramel blended with coffee, ice, and milk. Finished with whipped cream and caramel sauce for sweet perfection.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-honey-pot"></i> Caramel</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹270</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="menu-item" data-category="iced" data-price="210">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cold Brew.jpg" alt="Cold Brew" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Cold Brew</h3>
+                    <p>Smooth, less acidic coffee steeped for 24 hours. Served over ice for a naturally sweet and refreshing coffee experience.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-clock"></i> Slow Brewed</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Smooth</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹210</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="menu-item" data-category="frappe" data-price="280">
+                <div class="item-image-wrapper">
+                    <img src="assests/Oreo Cookies Frappe.jpg" alt="Oreo Frappe" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Hot Item
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Oreo Cookies Frappe</h3>
+                    <p>Crushed Oreo cookies blended with coffee, ice, and milk. Topped with whipped cream and more cookie crumbles for cookie lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie"></i> Cookies</span>
+                        <span class="tag"><i class="fas fa-star"></i> Special</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹280</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="menu-item" data-category="iced" data-price="190">
+                <div class="item-image-wrapper">
+                    <img src="assests/Iced Cappuccino.avif" alt="Iced Cappuccino" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Iced Cappuccino</h3>
+                    <p>Espresso over ice with cold milk and a layer of foam. A refreshing twist on the classic cappuccino for warm weather.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cloud"></i> Foamy</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹190</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 11 -->
+            <div class="menu-item" data-category="frappe" data-price="290">
+                <div class="item-image-wrapper">
+                    <img src="assests/Hazelnut Frappe.jpg" alt="Hazelnut Frappe" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Hazelnut Frappe</h3>
+                    <p>Rich hazelnut flavor blended with coffee and ice. Topped with whipped cream and hazelnut drizzle for nutty perfection.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Hazelnut</span>
+                        <span class="tag"><i class="fas fa-award"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹290</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 12 -->
+            <div class="menu-item" data-category="iced" data-price="240">
+                <div class="item-image-wrapper">
+                    <img src="assests/Vanilla Iced Coffee.webp" alt="Vanilla Iced Coffee" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Vanilla Iced Coffee</h3>
+                    <p>Smooth coffee with vanilla syrup over ice and milk. A sweet and creamy drink that's perfect for vanilla lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Vanilla</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Sweet</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹240</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <!-- BRAND -->
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- NEWSLETTER -->
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Search Functionality
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                if (text.includes(searchTerm)) {
+                    item.style.display = 'grid';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Filter Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = 'grid';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        // Add to cart animation
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

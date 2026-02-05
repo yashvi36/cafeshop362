@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burgers Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">BURGERS</h1>
+            <p class="section-subtitle">Gourmet vegetarian burgers made with quality ingredients</p>
+        </div>
+    </section>
+
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect burger...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="classic">
+                <i class="fas fa-burger"></i> Classic
+            </button>
+            <button class="filter-btn" data-filter="cheese">
+                <i class="fas fa-cheese"></i> Cheese
+            </button>
+            <button class="filter-btn" data-filter="gourmet">
+                <i class="fas fa-star"></i> Gourmet
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Classic Vegetarian Burgers -->
+            <div class="menu-item" data-category="classic" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Veggie Burger.jpg" alt="Veggie Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Veggie Burger</h3>
+                    <p>Homemade veggie patty with fresh vegetables and special sauce. Flavorful and satisfying meatless option.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Vegetarian</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Healthy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cheese" data-price="220">
+                <div class="item-image-wrapper">
+                    <img src="assests/Double Cheese Veggie Burger.jpg" alt="Cheese Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Double Cheese Veggie Burger</h3>
+                    <p>Veggie patty with double cheese, caramelized onions, and signature sauce. Pure cheesy indulgence vegetarian style.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Extra Cheese</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹220</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="200">
+                <div class="item-image-wrapper">
+                    <img src="assests/Paneer Tikka Burger.jpg" alt="Paneer Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-star"></i> Signature
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Paneer Tikka Burger</h3>
+                    <p>Tandoori paneer patty with mint chutney and onions. Indian fusion burger with authentic spices.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Paneer</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Tandoori</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹200</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            
+
+            <div class="menu-item" data-category="gourmet" data-price="220">
+                <div class="item-image-wrapper">
+                    <img src="assests/Falafel Burger.jpg" alt="Falafel Burger" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Falafel Burger</h3>
+                    <p>Crispy falafel patty with hummus, tahini, and fresh vegetables. Mediterranean flavors in burger form.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Vegan</span>
+                        <span class="tag"><i class="fas fa-globe"></i> Mediterranean</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹220</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cheese" data-price="240">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cheese Overload Burger.jpg" alt="Cheese Overload" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-cheese"></i> Cheesy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cheese Overload Burger</h3>
+                    <p>Veggie patty with three types of cheese and cheese sauce. For serious cheese lovers only!</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Triple Cheese</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹240</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="250">
+                <div class="item-image-wrapper">
+                    <img src="assests/Mexican Veggie Burger.jpg" alt="Mexican Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-pepper-hot"></i> Spicy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Mexican Veggie Burger</h3>
+                    <p>Spiced bean patty with jalapenos, salsa, and pepper jack cheese. Hot, zesty, and full of Mexican flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire-flame-curved"></i> Spicy</span>
+                        <span class="tag"><i class="fas fa-globe"></i> Mexican</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹250</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="260">
+                <div class="item-image-wrapper">
+                    <img src="assests/BBQ Paneer Burger.avif" alt="BBQ Paneer Burger" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>BBQ Paneer Burger</h3>
+                    <p>Grilled paneer with BBQ sauce, onion rings, and cheddar. Smoky, tangy, and loaded with flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> BBQ</span>
+                        <span class="tag"><i class="fas fa-cheese"></i> Paneer</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹260</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="classic" data-price="190">
+                <div class="item-image-wrapper">
+                    <img src="assests/Crispy Corn Burger.webp" alt="Corn Burger" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Crispy Corn Burger</h3>
+                    <p>Golden corn patty with lettuce, tomato, and mayo. Sweet, crunchy, and loved by everyone.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Corn</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Crispy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹190</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="270">
+                <div class="item-image-wrapper">
+                    <img src="assests/Italian Veggie Burger.jpg" alt="Italian Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-sparkles"></i> New
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Italian Veggie Burger</h3>
+                    <p>Veggie patty with pesto, mozzarella, sun-dried tomatoes, and basil. Mediterranean magic in a bun.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-pizza-slice"></i> Italian</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Pesto</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹270</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            
+            <div class="menu-item" data-category="gourmet" data-price="280">
+                <div class="item-image-wrapper">
+                    <img src="assests/Asian Fusion Burger.webp" alt="Asian Fusion Burger" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire-flame-curved"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Asian Fusion Burger</h3>
+                    <p>Spiced veggie patty with teriyaki glaze, Asian slaw, and sriracha mayo. East meets West deliciously.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-globe"></i> Asian</span>
+                        <span class="tag"><i class="fas fa-pepper-hot"></i> Spicy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹280</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="classic" data-price="170">
+                <div class="item-image-wrapper">
+                    <img src="assests/Simple Veggie Burger.jpg" alt="Simple Veggie" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Simple Veggie Burger</h3>
+                    <p>Classic veggie patty with lettuce, tomato, onion, and ketchup. No fuss, just pure burger goodness.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Vegetarian</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹170</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="290">
+                <div class="item-image-wrapper">
+                    <img src="assests/Deluxe Veggie Burger.jpg" alt="Deluxe Veggie" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Deluxe
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Deluxe Veggie Burger</h3>
+                    <p>Double veggie patty with avocado, cheese, grilled onions, and special sauce. Loaded with everything good!</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-star"></i> Deluxe</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹290</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(searchTerm) ? 'grid' : 'none';
+            });
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'grid' : 'none';
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

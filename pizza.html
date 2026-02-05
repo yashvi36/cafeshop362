@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">PIZZAS</h1>
+            <p class="section-subtitle">Wood-fired vegetarian pizzas with premium toppings</p>
+        </div>
+    </section>
+
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect pizza...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="classic">
+                <i class="fas fa-pizza-slice"></i> Classic
+            </button>
+            <button class="filter-btn" data-filter="gourmet">
+                <i class="fas fa-star"></i> Gourmet
+            </button>
+            <button class="filter-btn" data-filter="cheese">
+                <i class="fas fa-cheese"></i> Cheese
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Classic Pizzas -->
+            <div class="menu-item" data-category="classic" data-price="250">
+                <div class="item-image-wrapper">
+                    <img src="assests/Margherita Pizza.jpg" alt="Margherita Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic Italian pizza with fresh mozzarella, tomato sauce, and basil. Simple perfection in every slice.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-leaf"></i> Vegetarian</span>
+                        <span class="tag"><i class="fas fa-pizza-slice"></i> Italian</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹250</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="classic" data-price="280">
+                <div class="item-image-wrapper">
+                    <img src="assests/Veggie Supreme.jpg" alt="Veggie Supreme" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Veggie Supreme</h3>
+                    <p>Bell peppers, onions, mushrooms, olives, and tomatoes on a cheese base. Garden fresh in every bite.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Vegetarian</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Healthy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹280</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cheese" data-price="300">
+                <div class="item-image-wrapper">
+                    <img src="assests/Four Cheese Pizza.webp" alt="Four Cheese Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-cheese"></i> Cheesy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Four Cheese Pizza</h3>
+                    <p>Mozzarella, parmesan, gorgonzola, and fontina cheeses. A rich, creamy dream for cheese lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> 4 Cheese</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹300</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="270">
+                <div class="item-image-wrapper">
+                    <img src="assests/Paneer Tikka Pizza.jpg" alt="Paneer Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-heart"></i> Favorite
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Paneer Tikka Pizza</h3>
+                    <p>Indian-style pizza with tandoori paneer, bell peppers, and onions. Fusion cuisine at its finest.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Paneer</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Tandoori</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹270</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="classic" data-price="260">
+                <div class="item-image-wrapper">
+                    <img src="assests/Garden Fresh Pizza.webp" alt="Garden Fresh Pizza" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Garden Fresh Pizza</h3>
+                    <p>Spinach, broccoli, tomatoes, and artichokes. Light, healthy, and bursting with fresh vegetable flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Vegetarian</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Healthy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹260</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="320">
+                <div class="item-image-wrapper">
+                    <img src="assests/Pesto Veggie Pizza.jpg" alt="Pesto Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-star"></i> Signature
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Pesto Veggie Pizza</h3>
+                    <p>Basil pesto sauce with sun-dried tomatoes, artichokes, and mozzarella. Italian herbs in perfect harmony.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-leaf"></i> Pesto</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Gourmet</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹320</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cheese" data-price="310">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cheese Burst Pizza.avif" alt="Cheese Burst Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire-flame-curved"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cheese Burst Pizza</h3>
+                    <p>Extra cheese-filled crust with mozzarella topping. Every bite oozes with melted cheese goodness.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Extra Cheese</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Cheesy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹310</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="330">
+                <div class="item-image-wrapper">
+                    <img src="assests/Mexican Fiesta Pizza.webp" alt="Mexican Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-pepper-hot"></i> Spicy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Mexican Fiesta Pizza</h3>
+                    <p>Jalapenos, bell peppers, onions, black beans, and salsa. A fiery fusion of Italian and Mexican flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-pepper-hot"></i> Spicy</span>
+                        <span class="tag"><i class="fas fa-globe"></i> Mexican</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹330</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="classic" data-price="290">
+                <div class="item-image-wrapper">
+                    <img src="assests/Golden Corn Pizza.avif" alt="Corn Pizza" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Golden Corn Pizza</h3>
+                    <p>Sweet corn kernels with mozzarella and herbs. Simple, sweet, and loved by kids and adults alike.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Corn</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹290</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="340">
+                <div class="item-image-wrapper">
+                    <img src="assests/BBQ Paneer Pizza.jpg" alt="BBQ Paneer Pizza" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>BBQ Paneer Pizza</h3>
+                    <p>Grilled paneer with BBQ sauce, red onions, and cilantro. Smoky, tangy, and packed with Indian flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Paneer</span>
+                        <span class="tag"><i class="fas fa-fire"></i> BBQ</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹340</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cheese" data-price="320">
+                <div class="item-image-wrapper">
+                    <img src="assests/Double Cheese Margherita.jpg" alt="Double Cheese Pizza" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Double Cheese Margherita</h3>
+                    <p>Classic margherita with double mozzarella cheese. Extra cheesy version of the Italian favorite.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Double Cheese</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹320</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="gourmet" data-price="350">
+                <div class="item-image-wrapper">
+                    <img src="assests/Farmhouse Special Pizza.jpg" alt="Farmhouse Pizza" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-sparkles"></i> New
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Farmhouse Special Pizza</h3>
+                    <p>Loaded with fresh vegetables, mushrooms, olives, capsicum, and corn. A complete meal on a pizza base.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Loaded</span>
+                        <span class="tag"><i class="fas fa-star"></i> Special</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹350</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(searchTerm) ? 'grid' : 'none';
+            });
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'grid' : 'none';
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

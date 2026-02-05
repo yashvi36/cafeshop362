@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Coffee Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="menu-page-styles.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Menu Header -->
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">HOT COFFEE</h1>
+            <p class="section-subtitle">Rich, aromatic espresso-based drinks expertly crafted</p>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <!-- Filters -->
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect coffee...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="espresso">
+                <i class="fas fa-coffee"></i> Espresso
+            </button>
+            <button class="filter-btn" data-filter="milk">
+                <i class="fas fa-mug-hot"></i> Milk Based
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <!-- Menu Items -->
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Item 1 -->
+            <div class="menu-item" data-category="espresso" data-price="120">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Espresso.jpg" alt="Espresso" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Espresso</h3>
+                    <p>Rich, bold shot of pure coffee perfection. Extracted from premium Arabica beans for an intense flavor experience that awakens your senses.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bolt"></i> Strong</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Single Origin</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹120</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="menu-item" data-category="espresso" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Double Espresso.webp" alt="Double Espresso" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire-flame-curved"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Double Espresso</h3>
+                    <p>Double the intensity, double the pleasure. Two shots of our finest espresso for serious coffee lovers who crave maximum caffeine kick.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bolt"></i> Extra Strong</span>
+                        <span class="tag"><i class="fas fa-star"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="menu-item" data-category="milk" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cappuccino.jpg" alt="Cappuccino" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cappuccino</h3>
+                    <p>Perfect harmony of espresso, steamed milk, and velvety foam. Topped with a sprinkle of cocoa for extra indulgence. A timeless classic.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-droplet"></i> Creamy</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="menu-item" data-category="milk" data-price="200">
+                <div class="item-image-wrapper">
+                    <img src="assests/Caffe Latte.webp" alt="Latte" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Caffe Latte</h3>
+                    <p>Smooth and creamy espresso mixed with steamed milk. A comforting classic that's perfect any time of day for coffee lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cloud"></i> Smooth</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹200</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="menu-item" data-category="milk" data-price="220">
+                <div class="item-image-wrapper">
+                    <img src="assests/Caffe Mocha.jpg" alt="Mocha" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-candy-cane"></i> Sweet
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Caffe Mocha</h3>
+                    <p>Rich espresso blended with chocolate, steamed milk, and topped with whipped cream. A decadent treat for chocolate and coffee lovers alike.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Creamy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹220</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="menu-item" data-category="espresso" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/americano.jpg" alt="Americano" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Americano</h3>
+                    <p>Bold espresso shots diluted with hot water for a lighter, longer drink. Perfect for those who enjoy strong black coffee all day long.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-dumbbell"></i> Bold</span>
+                        <span class="tag"><i class="fas fa-ban"></i> No Milk</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="menu-item" data-category="milk" data-price="210">
+                <div class="item-image-wrapper">
+                    <img src="assests/Caramel Macchiato.jpg" alt="Macchiato" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-sparkles"></i> New
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Caramel Macchiato</h3>
+                    <p>Velvety steamed milk marked with espresso and finished with buttery caramel sauce. Sweet perfection in every sip that melts in your mouth.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-honey-pot"></i> Caramel</span>
+                        <span class="tag"><i class="fas fa-award"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹210</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="menu-item" data-category="milk" data-price="190">
+                <div class="item-image-wrapper">
+                    <img src="assests/Flat White2.jpg" alt="Flat White" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Flat White</h3>
+                    <p>Double ristretto shots with silky microfoam. A bolder, more intense take on the latte from down under. Coffee lovers' favorite.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bolt"></i> Strong</span>
+                        <span class="tag"><i class="fas fa-cloud"></i> Velvety</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹190</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="menu-item" data-category="espresso" data-price="150">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cortado.jpg" alt="Cortado" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Cortado</h3>
+                    <p>Equal parts espresso and steamed milk. Perfectly balanced Spanish classic that cuts through the intensity of espresso with just enough milk.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-balance-scale"></i> Balanced</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹150</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="menu-item" data-category="espresso" data-price="130">
+                <div class="item-image-wrapper">
+                    <img src="assests/Espresso Macchiato.webp" alt="Macchiato" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Espresso Macchiato</h3>
+                    <p>Traditional espresso 'marked' with a dollop of foamed milk. The perfect middle ground between straight espresso and milk-based drinks.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bolt"></i> Strong</span>
+                        <span class="tag"><i class="fas fa-star"></i> Traditional</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹130</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 11 -->
+            <div class="menu-item" data-category="milk" data-price="230">
+                <div class="item-image-wrapper">
+                    <img src="assests/Vanilla Latte.jpg" alt="Vanilla Latte" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Vanilla Latte</h3>
+                    <p>Smooth espresso with steamed milk infused with premium vanilla syrup. A sweet and aromatic twist on the classic latte.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Vanilla</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Sweet</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹230</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Item 12 -->
+            <div class="menu-item" data-category="milk" data-price="230">
+                <div class="item-image-wrapper">
+                    <img src="assests/Hazelnut Latte.webp" alt="Hazelnut Latte" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Hazelnut Latte</h3>
+                    <p>Rich espresso with steamed milk and hazelnut syrup. Nutty, smooth, and utterly delicious for those who love a hint of sweetness.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie"></i> Nutty</span>
+                        <span class="tag"><i class="fas fa-award"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹230</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+      <!-- Footer -->
+    <footer class="premium-footer" id="contact">
+    <div class="footer-wrapper">
+
+        <!-- BRAND -->
+        <div class="footer-card brand-card">
+            <h3>Beanova</h3>
+            <p class="tagline">Coffee Atelier</p>
+            <p class="desc">
+                Where passion meets perfection in every cup.  
+                Crafted with love, brewed with excellence.
+            </p>
+
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-card">
+            <h4>Contact</h4>
+            <ul class="footer-list">
+                <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+            </ul>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-card">
+            <h4>Quick Links</h4>
+            <ul class="footer-list links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="footer-card">
+            <h4>Stay Updated</h4>
+            <p class="small">New brews, offers & events</p>
+            <div class="newsletter-box">
+                <input type="email" placeholder="Email address">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+    </div>
+</footer>
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Search Functionality
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                if (text.includes(searchTerm)) {
+                    item.style.display = 'grid';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Filter Functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        if (filter === 'all' || item.dataset.category === filter) {
+                            item.style.display = 'grid';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        // Add to cart animation
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

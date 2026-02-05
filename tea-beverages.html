@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea & Beverages Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">TEA & BEVERAGES</h1>
+            <p class="section-subtitle">Premium teas and specialty hot beverages</p>
+        </div>
+    </section>
+
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect beverage...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="tea">
+                <i class="fas fa-mug-hot"></i> Tea
+            </button>
+            <button class="filter-btn" data-filter="special">
+                <i class="fas fa-star"></i> Special
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <div class="menu-item" data-category="tea" data-price="80">
+                <div class="item-image-wrapper">
+                    <img src="assests/Masala Chai.avif" alt="Masala Chai" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Masala Chai</h3>
+                    <p>Traditional Indian spiced tea brewed with aromatic spices, milk, and tea leaves. Warming and comforting with every sip.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Spiced</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Traditional</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹80</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="60">
+                <div class="item-image-wrapper">
+                    <img src="assests/Regular Tea.jpg" alt="Regular Tea" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Regular Tea</h3>
+                    <p>Classic Indian tea with milk and sugar. Simple, comforting, and perfect any time of day for tea lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-mug-hot"></i> Classic</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Simple</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹60</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="100">
+                <div class="item-image-wrapper">
+                    <img src="assests/Green Tea.avif" alt="Green Tea" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-leaf"></i> Healthy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Green Tea</h3>
+                    <p>Antioxidant-rich green tea. Light, refreshing, and packed with health benefits. Available in classic or flavored varieties.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Antioxidant</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Healthy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹100</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="110">
+                <div class="item-image-wrapper">
+                    <img src="assests/Lemon Ginger Tea.jpg" alt="Lemon Tea" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Lemon Ginger Tea</h3>
+                    <p>Refreshing tea infused with fresh lemon and ginger. Zesty, warming, and perfect for soothing your throat.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-lemon"></i> Citrus</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Ginger</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹110</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="120">
+                <div class="item-image-wrapper">
+                    <img src="assests/Fresh Mint Tea.jpg" alt="Mint Tea" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Fresh Mint Tea</h3>
+                    <p>Aromatic tea with fresh mint leaves. Cool, refreshing, and perfect for digestion after a meal.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Fresh</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Mint</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹120</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="130">
+                <div class="item-image-wrapper">
+                    <img src="assests/Chamomile Tea.webp" alt="Chamomile Tea" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Chamomile Tea</h3>
+                    <p>Gentle herbal tea with calming properties. Floral, soothing, and perfect before bedtime for relaxation.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-moon"></i> Calming</span>
+                        <span class="tag"><i class="fas fa-spa"></i> Herbal</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹130</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Earl Grey Tea.jpg" alt="Earl Grey" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-gem"></i> Premium
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Earl Grey Tea</h3>
+                    <p>Classic black tea infused with bergamot oil. Sophisticated, aromatic, and perfect for afternoon tea time.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-star"></i> Classic</span>
+                        <span class="tag"><i class="fas fa-crown"></i> Elegant</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="tea" data-price="90">
+                <div class="item-image-wrapper">
+                    <img src="assests/Adrak Chai (Ginger Tea).webp" alt="Adrak Chai" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Adrak Chai (Ginger Tea)</h3>
+                    <p>Strong tea with fresh ginger. Warming, spicy, and perfect for cold days or when you need an energy boost.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Spicy</span>
+                        <span class="tag"><i class="fas fa-bolt"></i> Energizing</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹90</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Special Beverages -->
+            <div class="menu-item" data-category="special" data-price="150">
+                <div class="item-image-wrapper">
+                    <img src="assests/Hot Chocolate.jpg" alt="Hot Chocolate" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-heart"></i> Favorite
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Hot Chocolate</h3>
+                    <p>Rich, creamy hot chocolate topped with whipped cream. Decadent and comforting, perfect for chocolate cravings.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Creamy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹150</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="special" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/White Hot Chocolate.png" alt="White Hot Chocolate" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>White Hot Chocolate</h3>
+                    <p>Luxurious white chocolate blended with steamed milk. Sweet, creamy, and wonderfully indulgent treat.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-candy-cane"></i> Sweet</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="special" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/Chai Latte.jpg" alt="Chai Latte" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Chai Latte</h3>
+                    <p>Spiced chai concentrate with steamed milk and foam. A modern twist on traditional masala chai with extra creaminess.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Spiced</span>
+                        <span class="tag"><i class="fas fa-cloud"></i> Foamy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="special" data-price="170">
+                <div class="item-image-wrapper">
+                    <img src="assests/Matcha Latte.jpg" alt="Matcha Latte" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-sparkles"></i> New
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Matcha Latte</h3>
+                    <p>Premium Japanese matcha green tea with steamed milk. Earthy, smooth, and packed with antioxidants and energy.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-leaf"></i> Matcha</span>
+                        <span class="tag"><i class="fas fa-bolt"></i> Energizing</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹170</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="special" data-price="190">
+                <div class="item-image-wrapper">
+                    <img src="assests/Nutella Hot Chocolate.jpg" alt="Nutella Hot Chocolate" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire-flame-curved"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Nutella Hot Chocolate</h3>
+                    <p>Rich Nutella blended with hot milk and topped with whipped cream. Hazelnut chocolate heaven in a cup.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Hazelnut</span>
+                        <span class="tag"><i class="fas fa-star"></i> Special</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹190</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="special" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Golden Turmeric Latte.jpg" alt="Turmeric Latte" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-leaf"></i> Healthy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Golden Turmeric Latte</h3>
+                    <p>Turmeric, ginger, and spices with steamed milk. Anti-inflammatory golden milk that's both healthy and delicious.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-heart"></i> Wellness</span>
+                        <span class="tag"><i class="fas fa-spa"></i> Ayurvedic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(searchTerm) ? 'grid' : 'none';
+            });
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'grid' : 'none';
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

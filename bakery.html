@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">BAKERY</h1>
+            <p class="section-subtitle">Freshly baked pastries, croissants, and breads</p>
+        </div>
+    </section>
+
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect baked item...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="pastry">
+                <i class="fas fa-cookie"></i> Pastries
+            </button>
+            <button class="filter-btn" data-filter="bread">
+                <i class="fas fa-bread-slice"></i> Breads
+            </button>
+            <button class="filter-btn" data-filter="croissant">
+                <i class="fas fa-croissant"></i> Croissants
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Croissants -->
+            <div class="menu-item" data-category="croissant" data-price="120">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Butter Croissant.webp" alt="Butter Croissant" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Butter Croissant</h3>
+                    <p>Flaky, buttery layers of perfection. Freshly baked every morning with premium French butter for authentic taste.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Fresh Daily</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹120</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="croissant" data-price="150">
+                <div class="item-image-wrapper">
+                    <img src="assests/Chocolate Croissant.jpg" alt="Chocolate Croissant" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Chocolate Croissant</h3>
+                    <p>Buttery croissant filled with rich dark chocolate. A French classic that melts in your mouth with every bite.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Favorite</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹150</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="croissant" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/Almond Croissant.webp" alt="Almond Croissant" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Almond Croissant</h3>
+                    <p>Flaky croissant filled with almond cream and topped with sliced almonds. Sweet, nutty, and absolutely divine.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Almond</span>
+                        <span class="tag"><i class="fas fa-star"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Pastries -->
+            <div class="menu-item" data-category="pastry" data-price="100">
+                <div class="item-image-wrapper">
+                    <img src="assests/Vegetable Puff.webp" alt="Puff Pastry" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Vegetable Puff</h3>
+                    <p>Crispy puff pastry filled with spiced potato and vegetable mixture. A savory snack that's perfect with chai.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Veg</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Savory</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹100</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="pastry" data-price="110">
+                <div class="item-image-wrapper">
+                    <img src="assests/Paneer Puff.jpg" alt="Paneer Puff" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Paneer Puff</h3>
+                    <p>Flaky pastry with savory paneer filling. Spiced just right and baked to golden perfection for cheese lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Paneer</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Spiced</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹110</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="pastry" data-price="90">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cheese Danish.jpg" alt="Danish" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-heart"></i> Favorite
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cheese Danish</h3>
+                    <p>Sweet pastry with creamy cheese filling. Light, flaky, and perfectly sweetened for a delightful morning treat.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Cheese</span>
+                        <span class="tag"><i class="fas fa-candy-cane"></i> Sweet</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹90</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="pastry" data-price="110">
+                <div class="item-image-wrapper">
+                    <img src="assests/Mixed Fruit Danish.jpg" alt="Fruit Danish" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Mixed Fruit Danish</h3>
+                    <p>Flaky Danish pastry topped with seasonal fruits and glaze. Fresh, colorful, and bursting with fruity flavors.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-apple-whole"></i> Fruity</span>
+                        <span class="tag"><i class="fas fa-leaf"></i> Fresh</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹110</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Breads & Garlic Breads -->
+            <div class="menu-item" data-category="bread" data-price="130">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Garlic Bread.webp" alt="Garlic Bread" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Garlic Bread</h3>
+                    <p>Toasted bread brushed with garlic butter and herbs. Crispy, aromatic, and absolutely irresistible.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Garlic</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹130</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="bread" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cheese Garlic Bread.jpg" alt="Cheese Garlic Bread" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-cheese"></i> Cheesy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cheese Garlic Bread</h3>
+                    <p>Garlic bread topped with melted mozzarella cheese. Gooey, garlicky, and perfect for sharing or not!</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Extra Cheese</span>
+                        <span class="tag"><i class="fas fa-star"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="bread" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/Stuffed Garlic Bread.jpg" alt="Stuffed Garlic Bread" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Stuffed Garlic Bread</h3>
+                    <p>Garlic bread stuffed with cheese and vegetables. Crispy outside, gooey inside, and loaded with flavor.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Stuffed</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Deluxe</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            
+
+            <div class="menu-item" data-category="bread" data-price="100">
+                <div class="item-image-wrapper">
+                    <img src="assests/Ciabatta Bread.avif" alt="Ciabatta" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Ciabatta Bread</h3>
+                    <p>Italian bread with airy texture and crispy crust. Ideal for paninis, sandwiches, or dipping in olive oil.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-bread-slice"></i> Italian</span>
+                        <span class="tag"><i class="fas fa-cloud"></i> Airy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹100</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="bread" data-price="120">
+                <div class="item-image-wrapper">
+                    <img src="assests/Sourdough Bread.jpg" alt="Sourdough" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-star"></i> Artisan
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Sourdough Bread</h3>
+                    <p>Naturally fermented artisan bread with tangy flavor. Chewy crust, soft center, and perfect for toast.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Natural</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Artisan</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹120</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="bread" data-price="90">
+                <div class="item-image-wrapper">
+                    <img src="assests/Herb Focaccia.webp" alt="Focaccia" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Herb Focaccia</h3>
+                    <p>Italian flatbread topped with herbs and olive oil. Soft, aromatic, and perfect as an appetizer or side.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-leaf"></i> Herbs</span>
+                        <span class="tag"><i class="fas fa-pizza-slice"></i> Italian</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹90</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- More Items -->
+            <div class="menu-item" data-category="pastry" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Cinnamon Roll.webp" alt="Cinnamon Roll" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Hot Item
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Cinnamon Roll</h3>
+                    <p>Soft, sweet roll swirled with cinnamon and topped with cream cheese frosting. Warm, gooey, and irresistible.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-candy-cane"></i> Sweet</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Cinnamon</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="bread" data-price="110">
+                <div class="item-image-wrapper">
+                    <img src="assests/Multigrain Bread.webp" alt="Multigrain Bread" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-leaf"></i> Healthy
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Multigrain Bread</h3>
+                    <p>Wholesome bread packed with seeds and grains. Nutritious, hearty, and perfect for healthy sandwiches.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Whole Grain</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Healthy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹110</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="pastry" data-price="95">
+                <div class="item-image-wrapper">
+                    <img src="assests/Blueberry Muffin.webp" alt="Muffin" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Blueberry Muffin</h3>
+                    <p>Moist muffin bursting with fresh blueberries. Lightly sweetened and perfect for breakfast or snacking.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Berries</span>
+                        <span class="tag"><i class="fas fa-mug-hot"></i> Breakfast</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹95</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="pastry" data-price="95">
+                <div class="item-image-wrapper">
+                    <img src="assests/Chocolate Chip Muffin.webp" alt="Chocolate Muffin" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Chocolate Chip Muffin</h3>
+                    <p>Rich chocolate muffin loaded with chocolate chips. Soft, moist, and perfect for chocolate cravings.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹95</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(searchTerm) ? 'grid' : 'none';
+            });
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'grid' : 'none';
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

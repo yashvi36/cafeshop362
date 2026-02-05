@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desserts Menu - Beanova Coffee</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu-page-styles.css">
+</head>
+<body>
+    <div class="animated-bg">
+        <div class="shape shape1"></div>
+        <div class="shape shape2"></div>
+        <div class="shape shape3"></div>
+    </div>
+
+    <header id="header">
+        <nav>
+            <div class="logo">
+                <span class="logo-text">BEANOVA</span>
+                <span class="logo-subtitle">Coffee Atelier</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="index.html#menu"><i class="fas fa-utensils"></i> Menu</a></li>
+                <li><a href="index.html#about"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="index.html#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="index.html" class="order-btn">
+                    <i class="fas fa-arrow-left"></i> Back
+                </a>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="menu-page-header">
+        <div style="text-align: center;">
+            <h1 class="section-title">DESSERTS</h1>
+            <p class="section-subtitle">Decadent cakes, cookies, and sweet treats</p>
+        </div>
+    </section>
+
+    <section style="padding: 4rem 5%; max-width: 1400px; margin: 0 auto;">
+        
+        <div class="menu-filters">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search for your perfect dessert...">
+            </div>
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-list"></i> All
+            </button>
+            <button class="filter-btn" data-filter="cake">
+                <i class="fas fa-cake-candles"></i> Cakes
+            </button>
+            <button class="filter-btn" data-filter="cookie">
+                <i class="fas fa-cookie-bite"></i> Cookies
+            </button>
+            <button class="filter-btn" data-filter="ice-cream">
+                <i class="fas fa-ice-cream"></i> Ice Cream
+            </button>
+            <button class="filter-btn" data-sort="price-low">
+                <i class="fas fa-arrow-up"></i> Price Low
+            </button>
+            <button class="filter-btn" data-sort="price-high">
+                <i class="fas fa-arrow-down"></i> Price High
+            </button>
+        </div>
+
+        <div class="menu-items-grid" id="menuGrid">
+            
+            <!-- Cakes -->
+            <div class="menu-item" data-category="cake" data-price="180">
+                <div class="item-image-wrapper">
+                    <img src="assests/Death by Chocolate Cake.jpg" alt="Chocolate Cake" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Best Seller
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Death by Chocolate Cake</h3>
+                    <p>Rich, moist chocolate cake layered with chocolate ganache. A chocolate lover's dream that melts in your mouth.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Popular</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹180</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/Red Velvet Cake.jpg" alt="Red Velvet" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Red Velvet Cake</h3>
+                    <p>Velvety red cake with cream cheese frosting. Smooth, elegant, and perfectly sweet with a hint of cocoa.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-heart"></i> Classic</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Premium</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="150">
+                <div class="item-image-wrapper">
+                    <img src="assests/New York Cheesecake.jpg" alt="Cheesecake" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>New York Cheesecake</h3>
+                    <p>Creamy, rich cheesecake on graham cracker crust. Dense, smooth, and the ultimate comfort dessert.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cheese"></i> Creamy</span>
+                        <span class="tag"><i class="fas fa-star"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹150</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="170">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Tiramisu.webp" alt="Tiramisu" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-star"></i> Signature
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Tiramisu</h3>
+                    <p>Italian dessert with coffee-soaked ladyfingers and mascarpone cream. Elegant, sophisticated, and coffee-infused.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-coffee"></i> Coffee</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Italian</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹170</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Carrot Cake.jpg" alt="Carrot Cake" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Carrot Cake</h3>
+                    <p>Moist spiced cake with carrots and walnuts, topped with cream cheese frosting. Perfectly spiced and delicious.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-carrot"></i> Spiced</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Homestyle</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="190">
+                <div class="item-image-wrapper">
+                    <img src="assests/Molten Lava Cake.jpg" alt="Molten Lava Cake" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire-flame-curved"></i> Hot
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Molten Lava Cake</h3>
+                    <p>Warm chocolate cake with gooey molten center. Served with vanilla ice cream for the ultimate indulgence.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-fire"></i> Warm</span>
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹190</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Cookies -->
+            <div class="menu-item" data-category="cookie" data-price="80">
+                <div class="item-image-wrapper">
+                    <img src="assests/Chocolate Chip Cookie.jpg" alt="Chocolate Chip Cookie" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-crown"></i> Classic
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Chocolate Chip Cookie</h3>
+                    <p>Classic cookie loaded with chocolate chips. Crispy outside, chewy inside, and simply irresistible.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Classic</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹80</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cookie" data-price="90">
+                <div class="item-image-wrapper">
+                    <img src="assests/Double Chocolate Cookie.jpg" alt="Double Chocolate Cookie" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Double Chocolate Cookie</h3>
+                    <p>Rich chocolate cookie with white and dark chocolate chips. Double the chocolate, double the pleasure.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Chocolate</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Rich</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹90</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cookie" data-price="85">
+                <div class="item-image-wrapper">
+                    <img src="assests/Oatmeal Raisin Cookie.webp" alt="Oatmeal Cookie" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Oatmeal Raisin Cookie</h3>
+                    <p>Wholesome oats with sweet raisins. Chewy, hearty, and perfect with a cup of coffee or tea.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-seedling"></i> Oats</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Wholesome</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹85</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cookie" data-price="95">
+                <div class="item-image-wrapper">
+                    <img src="assests/French Macarons (Pack of 3).jpg" alt="Macaron" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-gem"></i> Premium
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>French Macarons (Pack of 3)</h3>
+                    <p>Delicate almond meringue cookies in assorted flavors. Light, airy, and elegantly French. Colors may vary.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-star"></i> French</span>
+                        <span class="tag"><i class="fas fa-seedling"></i> Almond</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹95</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- Ice Cream & Frozen -->
+            <div class="menu-item" data-category="ice-cream" data-price="120">
+                <div class="item-image-wrapper">
+                    <img src="assests/Classic Ice Cream Sundae.webp" alt="Ice Cream Sundae" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-fire"></i> Popular
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Classic Ice Cream Sundae</h3>
+                    <p>Three scoops of ice cream with chocolate sauce, nuts, and cherry. A timeless treat for all ages.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Classic</span>
+                        <span class="tag"><i class="fas fa-candy-cane"></i> Sweet</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹120</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="ice-cream" data-price="150">
+                <div class="item-image-wrapper">
+                    <img src="assests/Brownie Sundae.webp" alt="Brownie Sundae" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Brownie Sundae</h3>
+                    <p>Warm brownie with vanilla ice cream, hot fudge, and whipped cream. Heaven in a bowl for chocolate lovers.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Brownie</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Warm</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹150</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="ice-cream" data-price="100">
+                <div class="item-image-wrapper">
+                    <img src="assests/Artisan Ice Cream (2 Scoops).webp" alt="Ice Cream Scoop" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Artisan Ice Cream (2 Scoops)</h3>
+                    <p>Choose from vanilla, chocolate, strawberry, mango, or pistachio. Creamy, smooth, and made fresh daily.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-ice-cream"></i> Fresh</span>
+                        <span class="tag"><i class="fas fa-heart"></i> Creamy</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹100</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="ice-cream" data-price="140">
+                <div class="item-image-wrapper">
+                    <img src="assests/Affogato2.jpg" alt="Affogato" class="item-image">
+                    <span class="item-badge">
+                        <i class="fas fa-coffee"></i> Coffee
+                    </span>
+                </div>
+                <div class="item-details">
+                    <h3>Affogato</h3>
+                    <p>Vanilla gelato drowned in a shot of hot espresso. The perfect marriage of coffee and dessert.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-coffee"></i> Espresso</span>
+                        <span class="tag"><i class="fas fa-gem"></i> Italian</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹140</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <!-- More Desserts -->
+            <div class="menu-item" data-category="cake" data-price="130">
+                <div class="item-image-wrapper">
+                    <img src="assests/Fudge Brownie.webp" alt="Brownie" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Fudge Brownie</h3>
+                    <p>Rich, gooey chocolate brownie. Dense, fudgy, and intensely chocolatey. Perfect warmed up with ice cream.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-cookie-bite"></i> Fudgy</span>
+                        <span class="tag"><i class="fas fa-fire"></i> Rich</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹130</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+            <div class="menu-item" data-category="cake" data-price="160">
+                <div class="item-image-wrapper">
+                    <img src="assests/Tres Leches Cake.webp" alt="Tres Leches" class="item-image">
+                </div>
+                <div class="item-details">
+                    <h3>Tres Leches Cake</h3>
+                    <p>Sponge cake soaked in three milks and topped with whipped cream. Moist, sweet, and utterly delicious.</p>
+                    <div class="item-tags">
+                        <span class="tag"><i class="fas fa-droplet"></i> Moist</span>
+                        <span class="tag"><i class="fas fa-star"></i> Latin</span>
+                    </div>
+                </div>
+                <div class="item-price-section">
+                    <span class="price">₹160</span>
+                    <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="premium-footer" id="contact">
+        <div class="footer-wrapper">
+            <div class="footer-card brand-card">
+                <h3>Beanova</h3>
+                <p class="tagline">Coffee Atelier</p>
+                <p class="desc">
+                    Where passion meets perfection in every cup.  
+                    Crafted with love, brewed with excellence.
+                </p>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-card">
+                <h4>Contact</h4>
+                <ul class="footer-list">
+                    <li><i class="fas fa-location-dot"></i> Surat, Gujarat</li>
+                    <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fas fa-envelope"></i> info@beanova.com</li>
+                    <li><i class="fas fa-clock"></i> 7 AM – 11 PM</li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Quick Links</h4>
+                <ul class="footer-list links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-card">
+                <h4>Stay Updated</h4>
+                <p class="small">New brews, offers & events</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address">
+                    <button><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Beanova Coffee Atelier • Brewed with ☕ & ❤️
+        </div>
+    </footer>
+
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        const searchInput = document.getElementById('searchInput');
+        const menuItems = document.querySelectorAll('.menu-item');
+
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            menuItems.forEach(item => {
+                const text = item.textContent.toLowerCase();
+                item.style.display = text.includes(searchTerm) ? 'grid' : 'none';
+            });
+        });
+
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const sort = btn.dataset.sort;
+
+                if (filter) {
+                    menuItems.forEach(item => {
+                        item.style.display = (filter === 'all' || item.dataset.category === filter) ? 'grid' : 'none';
+                    });
+                } else if (sort) {
+                    const menuGrid = document.getElementById('menuGrid');
+                    const itemsArray = Array.from(menuItems);
+                    itemsArray.sort((a, b) => {
+                        const priceA = parseInt(a.dataset.price);
+                        const priceB = parseInt(b.dataset.price);
+                        return sort === 'price-low' ? priceA - priceB : priceB - priceA;
+                    });
+                    itemsArray.forEach(item => menuGrid.appendChild(item));
+                }
+            });
+        });
+
+        document.querySelectorAll('.add-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'linear-gradient(135deg, #06FFA5, #00B4D8)';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-plus"></i> Add';
+                    this.style.background = 'linear-gradient(135deg, var(--primary), var(--accent))';
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html> 
